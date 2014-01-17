@@ -1,4 +1,6 @@
-Find the app in the Chrome Web Store [here](https://chrome.google.com/webstore/detail/mosh-client/ooiklbnjmhbcgemelgfhaeaocllobloj).
+# Mosh for Chrome
+
+  Find the app in the Chrome Web Store [here](https://chrome.google.com/webstore/detail/mosh-client/ooiklbnjmhbcgemelgfhaeaocllobloj).
 
 ### Key-based ssh Authentication
 
