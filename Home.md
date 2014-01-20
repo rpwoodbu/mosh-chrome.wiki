@@ -2,6 +2,10 @@
 
   Find the app in the Chrome Web Store [here](https://chrome.google.com/webstore/detail/mosh-client/ooiklbnjmhbcgemelgfhaeaocllobloj).
 
+  Join the low-traffic [announce list](https://groups.google.com/d/forum/mosh-chrome-announce) to get updates about releases and other news.
+
+  Join the [users list](https://groups.google.com/d/forum/mosh-chrome-users) or send mail to mosh-chrome-users@googlegroups.com.
+
 ### Topics
 
  * [[FAQ]]
