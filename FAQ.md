@@ -12,4 +12,4 @@ Mosh for Chrome uses Chrome's "Packaged App" mode to gain UDP abilities, necessa
 
 ### How can I get involved with the project?
 
-Please submit GitHub issues and make GitHub pull requests! The `README.md` file in the project has details on how to build and run the app. It is fairly straightforward, as very few external dependencies are required.
+Please submit GitHub issues and make GitHub pull requests! The `README.md` file in the project has details on how to build and run the app. It is fairly straightforward, as very few external dependencies are required. Also check out the [[Code Walk]].
