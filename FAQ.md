@@ -1,0 +1,3 @@
+### What is Mosh for Chrome?
+
+Mosh for Chrome is a port of [Mosh](http://mosh.mit.edu), the mobile shell, that works in Chrome, and especially Chrome OS (i.e., Chromebooks, Chromeboxen). In short, Mosh allows you to keep a shell session working and usable even under bad networking conditions (see the [Mosh](http://mosh.mit.edu) website for details). This is especially useful in a web-centric environment (i.e., Chrome OS), where there's an expectation that you can put your machine in standby without worrying about what you're currently doing. Mosh easily tolerates losing connection to the server for long periods of time, and even switching to another network.
