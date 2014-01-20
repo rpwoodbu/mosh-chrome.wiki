@@ -1,3 +1,15 @@
 ### What is Mosh for Chrome?
 
 Mosh for Chrome is a port of [Mosh](http://mosh.mit.edu), the mobile shell, that works in Chrome, and especially Chrome OS (i.e., Chromebooks, Chromeboxen). In short, Mosh allows you to keep a shell session working and usable even under bad networking conditions (see the [Mosh](http://mosh.mit.edu) website for details). This is especially useful in a web-centric environment (i.e., Chrome OS), where there's an expectation that you can put your machine in standby without worrying about what you're currently doing. Mosh easily tolerates losing connection to the server for long periods of time, and even switching to another network.
+
+### How do I use Mosh for Chrome?
+
+You need to have the `mosh-server` installed on the remote machine, which is the very same `mosh-server` as used by the regular [Mosh](http://mosh.mit.edu). If you get the regular Mosh working on your server, Mosh for Chrome should work just the same. The `mosh-server` does not run as a daemon, but rather is normally started by Mosh for Chrome by connecting first via ssh; this ssh connection is closed as soon as the `mosh-server` is started.
+
+### How does it work?
+
+Mosh for Chrome uses Chrome's "Packaged App" mode to gain UDP abilities, necessary for the Mosh protocol. It also uses Chrome's [Native Client](https://developers.google.com/native-client) (aka "NaCl") to run the actual Mosh C++ code in the browser natively. This means that it is easy to track changes and enhancements to the upstream Mosh project, as this is more of a port, and not another implementation. Specifically, it uses [Portable Native Client](https://developers.google.com/native-client/dev/nacl-and-pnacl) (aka "PNaCl") to build a portable binary that works on any architecture. The program runs in the Native Client sandbox, so just like any other web page, it does not have access to data outside the app, with the exception of being able to make arbitrary network connections. It gains the ability to make arbitrary connections by requesting permission to do so, which you will see when you first install the app.
+
+### How can I get involved with the project?
+
+Please submit GitHub issues and make GitHub pull requests! The `README.md` file in the project has details on how to build and run the app. It is fairly straightforward, as very few external dependencies are required.
