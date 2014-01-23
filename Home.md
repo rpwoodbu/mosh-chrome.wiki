@@ -6,6 +6,8 @@
 
   Join the [users list](https://groups.google.com/d/forum/mosh-chrome-users) or send mail to mosh-chrome-users@googlegroups.com.
 
+  Please let the users list know if you're having trouble, and [file issues](https://github.com/rpwoodbu/mosh-chrome/issues) here on GitHub.
+
 ### Topics
 
  * [[FAQ]]
