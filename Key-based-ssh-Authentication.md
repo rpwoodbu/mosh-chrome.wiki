@@ -1,6 +1,6 @@
   To use an ssh key to authenticate, currently you must "side-load" the key using the Javascript console. It will stay loaded in the browser's local storage (not synced) permanently, so this is a one-time operation. Currently you are limited to only one key. It is recommended to use a key hardened with a passphrase.
 
-  First, you need to get the Javascript console open for the Mosh app. Visit `chrome://extensions`, and turn on "Developer mode". Find Mosh in the list, and launch it. You should see a `mosh_client.html` link; if you don't, refresh the extensions page. Click that link to bring up the Developer Tools, then click "Console".
+  First, you need to get the Javascript console open for the Mosh app. Launch the Mosh app (no need to connect), then, in another window, visit `chrome://extensions`, and turn on "Developer mode". Find Mosh in the list; you should see a `mosh_client.html` link. If you don't, refresh the extensions page. Click that link to bring up the Developer Tools, then click "Console".
 
   Second, find your private key, and run this command to put it in a form suitable for Javascript:
 
@@ -10,7 +10,7 @@
 
   That said, copy this to your clipboard (or find another way), carefully omitting the last backslash, then enter this command into the console:
 
-    > ssh_key = "[PASTE HERE]"
+    > ssh_key = "PASTE HERE"
 
   Your key is likely large, so this will be a lot of text. Be sure to type both the starting and ending quotes. Now run this command to store this permanently:
 
