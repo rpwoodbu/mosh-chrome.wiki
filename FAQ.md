@@ -16,6 +16,12 @@ Mosh for Chrome uses the same hterm Javascript terminal emulator as does the fam
 
 Unfortunately, they don't tell you *how* to open the Javascript console. Go to `chrome://extensions` and click `Developer mode`. Then find Mosh on the page, and while Mosh is running and connected, click `mosh_window.html`. That will pop up the developer tools; there click `Console`.
 
+**Pro tip!** If you want to use your window manager's key bindings (e.g, 'Alt-minus' on Chrome OS to minimize), try this:
+
+    mosh_client_.io.terminal_.prefs_.set('alt-sends-what', 'browser-key');
+
+These settings sync across devices, so you only have to go through this pain once.
+
 ### How does it work?
 
 Mosh for Chrome uses Chrome's "Packaged App" mode to gain UDP abilities, necessary for the Mosh protocol. It also uses Chrome's [Native Client](https://developers.google.com/native-client) (aka "NaCl") to run the actual Mosh C++ code in the browser natively. This means that it is easy to track changes and enhancements to the upstream Mosh project, as this is more of a port, and not another implementation. Specifically, it uses [Portable Native Client](https://developers.google.com/native-client/dev/nacl-and-pnacl) (aka "PNaCl") to build a portable binary that works on any architecture. The program runs in the Native Client sandbox, so just like any other web page, it does not have access to data outside the app, with the exception of being able to make arbitrary network connections. It gains the ability to make arbitrary connections by requesting permission to do so, which you will see when you first install the app.
