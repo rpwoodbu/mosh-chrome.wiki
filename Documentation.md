@@ -12,4 +12,4 @@ Should you need to setup the connection manually, choose `manual` mode. Then man
 
 ## Simultaneous sessions
 
-You can connect to more than one server at a time, or even connect multiple times to the same server. When you click `connect`, that window is closed, and a new terminal window appears. To start a new session, either launch the app again, or on Chrome OS, right-click the icon in the "shelf" (usually on the bottom) and select `New session`. Enter new values in the fields, and click `connect`.
+You can connect to more than one server at a time, or even connect multiple times to the same server. To start a new session, either launch the app again, or on Chrome OS, right-click the icon in the "shelf" (usually on the bottom) and select `New session`.
