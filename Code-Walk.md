@@ -17,8 +17,7 @@ Note that a compiler is not in that list. That is part of the NaCl SDK. Here's a
 
   * Mosh
   * NaCl SDK
-  * naclports (includes zlib, openssl, ncurses, and more)
-  * [libssh](http://www.libssh.org/) (ssh is only used during session setup)
+  * naclports (includes zlib, openssl, ncurses, libssh, and more)
   * hterm (Javascript terminal emulator)
 
 ## File Hierarchy
@@ -31,8 +30,9 @@ Here are some highlights in the directory tree:
  * `build/` - This is not in the repo, but is created by the build script, and contains lots of intermediate build data, including things downloaded by the build script (e.g., the SDK).
  * `src/Makefile` - The Makefile that builds the Mosh for Chrome part after the dependencies are built, and links everything together to produce the final app.
  * `src/include/` - This has some rather hacky header files for making dependencies build. This is not part of the main Mosh for Chrome codebase, per se.
- * `src/mosh_nacl.cc` - This is the main entry point to Mosh for Chrome. It includes all the logic which really makes the app, including the ssh session setup code, and the communication between Mosh and hterm.
+ * `src/mosh_nacl.{cc.h}` - This is the main entry point to Mosh for Chrome. It includes all the logic which really makes the app, especially the communication between Mosh and hterm.
  * `src/pepper_wrapper.{cc,h}` - This contains a bunch of stub functions for making POSIX I/O direct into our POSIX emulation code.
  * `src/pepper_posix*` - All these files implement the POSIX I/O emulation at a high level. They are the "impedance matching" between the POSIX blocking calls (including `select()`) and the Javascript-style asynchronous callback style that the Pepper API uses. These files really stand on their own, and may be broken out into a separate project at some point.
  * `src/ssh.{cc,h}` - This is a C++ API to libssh. The one libssh comes with is weak. It also stands on its own and could be separated.
+ * `src/ssh_login.{cc,h}` - This implements the SSH session setup code.
  * `src/app/` - All the files that make up the distributable app. The `build.sh` and `Makefile` will dump more things in here. This directory can be side-loaded into your browser as an "unpacked extension" under `chrome://extensions`. There will also be a ZIP file in here which is what is uploaded to the Chrome Web Store.
