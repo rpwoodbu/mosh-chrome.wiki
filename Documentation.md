@@ -1,3 +1,5 @@
+For anything this document doesn't cover, see the [[FAQ]].
+
 ## Setup
 
 Mosh for Chrome depends on the server having `mosh` installed. See http://mosh.mit.edu for instructions on doing that. You should then be able to use Mosh for Chrome easily.
