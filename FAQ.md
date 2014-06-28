@@ -20,6 +20,15 @@ Unfortunately, they don't tell you *how* to open the Javascript console. Go to `
 
     mosh_client_.io.terminal_.prefs_.set('alt-sends-what', 'browser-key');
 
+You can also experiment with custom terminal init strings. For instance:
+
+    chrome.storage.sync.set({"term_init_string": "\x1b[?1005h\x1b[?1002h" }, function() { console.log("ok"); });
+
+This will enable UTF8 mouse codes to be sent from the terminal. This is hacky, but nice for
+experimentation. To remove the init string:
+
+    chrome.storage.sync.remove("term_init_string", function() { console.log("ok"); });
+
 These settings sync across devices, so you only have to go through this pain once.
 
 ### How does it work?
