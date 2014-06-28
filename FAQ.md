@@ -20,7 +20,7 @@ Unfortunately, they don't tell you *how* to open the Javascript console. Go to `
 
     mosh_client_.io.terminal_.prefs_.set('alt-sends-what', 'browser-key');
 
-You can also experiment with custom terminal init strings. For instance:
+You can also experiment with custom terminal init strings. This one has to be done in the `mosh_client.html` JS console. For instance:
 
     chrome.storage.sync.set({"term_init_string": "\x1b[?1005h\x1b[?1002h" }, function() { console.log("ok"); });
 
