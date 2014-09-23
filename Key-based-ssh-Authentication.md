@@ -1,21 +1,9 @@
-  To use an ssh key to authenticate, currently you must "side-load" the key using the Javascript console. It will stay loaded in the browser's local storage (not synced) permanently, so this is a one-time operation. Currently you are limited to only one key. It is recommended to use a key hardened with a passphrase.
+  You may use a private ssh key to authenticate when connecting over ssh. It may be encrypted with a passphrase if desired. Click on "Add ssh key" on the right side of the session setup window, paste your key into the box, and click "Save".
 
-  First, you need to get the Javascript console open for the Mosh app. Launch the Mosh app (no need to connect), then, in another window, visit `chrome://extensions`, and turn on "Developer mode". Find Mosh in the list; you should see a `mosh_client.html` link. If you don't, refresh the extensions page. Click that link to bring up the Developer Tools, then click "Console".
+  A few notes:
 
-  Second, find your private key, and run this command to put it in a form suitable for Javascript:
-
-    $ sed -e 's/$/\\n\\/' < PATH_TO_PRIVATE_KEY
-
-  Disclaimer: Copying sensitive data into your clipboard may not be the best security practice.
-
-  That said, copy this to your clipboard (or find another way), carefully omitting the last backslash, then enter this command into the console:
-
-    > ssh_key = "PASTE HERE"
-
-  Your key is likely large, so this will be a lot of text. Be sure to type both the starting and ending quotes. Now run this command to store this permanently:
-
-    > chrome.storage.local.set({"ssh_key": ssh_key}, function() { console.log("ok"); })
-
-  This should print "ok" to the console; if it does not, you did something wrong.
-
-  You may now close all the windows you opened. When you run the app normally, and use ssh mode, it will first try to use your key. If the key fails, it will try another authentication mode. If you don't want to use your key, just hit `Enter` at the "Passphrase" prompt.
+  * The key should be in PEM format. This is typically what you would find in your `~/.ssh/id_rsa` file, so you can just copy/paste the whole contents of that file.
+  * Mosh for Chrome will _not_ display your saved key when you return to the "Add ssh key" window. As the key is sensitive information, there is no way through the UI to retrieve your saved key.
+  * For similar security reasons, your key is not synchronized across browsers. If you use multiple browsers (or browser profiles), you must add your key separately in each one. If there is demand for key synchronization, I will consider adding it as an option.
+  * Unless your key is protected with a passphrase, it is _not encrypted_, and can be read by anyone who gains access to your computer. It is recommended to use encrypted local storage for maximum security. If you are using Chrome OS, congratulations, you already enjoy per-user encrypted local storage. But even then, if someone gains authenticated access your account on your Chromebook, they can use the Javascript Console to retrieve your key. You have been warned.
+  * To remove the key, either uninstall Mosh for Chrome, or "add" a blank key. Currently, only one key can be stored at a time, so storing a blank key overwrites any existing key.
