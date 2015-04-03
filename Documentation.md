@@ -15,3 +15,7 @@ Should you need to setup the connection manually, choose `manual` mode. Then man
 ## Simultaneous sessions
 
 You can connect to more than one server at a time, or even connect multiple times to the same server. To start a new session, either launch the app again, or on Chrome OS, right-click the icon in the "shelf" (usually on the bottom) and select `New session`.
+
+## Copy/Paste
+
+To copy, simply highlight text; it will automatically be placed in your clipboard. To paste, use `Ctrl-Shift-V` (or `Command-V` on the Mac), `Shift-Insert`, or right-click. (NB: Right-clicking is known not to work on Windows.) See the `hterm` [FAQ](http://git.chromium.org/gitweb/?p=chromiumos/platform/assets.git;a=blob;f=chromeapps/nassh/doc/faq.txt) for more information.
