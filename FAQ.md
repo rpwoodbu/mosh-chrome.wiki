@@ -10,6 +10,12 @@ You need to have the `mosh-server` installed on the remote machine, which is the
 
 See [[Key-based ssh Authentication]].
 
+### How do I scroll?
+
+[Mosh](http://mosh.mit.edu) does not support scrolling. This is not a limitation of Mosh for Chrome, but a limitation of [Mosh](http://mosh.mit.edu) itself. It has to do with the fact that [Mosh](http://mosh.mit.edu) may not send intermediate terminal changes to the client, especially over poor connections (that's kinda the point), so the client simply may not have the data for the scrollback buffer.
+
+The best way to work around this problem is to use [Mosh](http://mosh.mit.edu) in conjunction with programs such as `screen` or [`tmux`](http://tmux.github.io/), which have their own server-side scrollback buffers. These programs also serve to preserve your shell sessions in the event that your [Mosh](http://mosh.mit.edu) session is lost (e.g., your client machine crashes), so their use is highly recommended.
+
 ### How can I change the way the terminal looks (font, color, etc.)?
 
 Mosh for Chrome uses the same hterm Javascript terminal emulator as does the famous [Secure Shell](https://chrome.google.com/webstore/detail/secure-shell/pnhechapfaindjhompbnflcldabbghjo) app, and the same tricks work here. Search [their FAQ](https://github.com/libapps/libapps-mirror/blob/master/nassh/doc/faq.txt) for "How do I set terminal preferences". It requires opening the Javascript console. In the example commands, replace `term_` with `mosh_client_.io.terminal_`.
