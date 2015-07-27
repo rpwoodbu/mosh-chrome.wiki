@@ -1,6 +1,6 @@
 # Mosh for Chrome
 
-  Find the app in the Chrome Web Store [here](https://chrome.google.com/webstore/detail/mosh-client/ooiklbnjmhbcgemelgfhaeaocllobloj).
+  Find the app in the Chrome Web Store [here](https://chrome.google.com/webstore/detail/mosh-client/ooiklbnjmhbcgemelgfhaeaocllobloj). (For those who like to live on the bleeding, there's also a [dev channel](https://chrome.google.com/webstore/detail/mosh-dev/hmgggebkhjjkiimkjlknpdgapncghehh).)
 
   Join the low-traffic [announce list](https://groups.google.com/d/forum/mosh-chrome-announce) to get updates about releases and other news.
 
