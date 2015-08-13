@@ -19,3 +19,23 @@ You can connect to more than one server at a time, or even connect multiple time
 ## Copy/Paste
 
 To copy, simply highlight text; it will automatically be placed in your clipboard. To paste, use `Ctrl-Shift-V` (or `Command-V` on the Mac), `Shift-Insert`, or right-click. (NB: Right-clicking is known not to work on Windows.) See the `hterm` [FAQ](http://git.chromium.org/gitweb/?p=chromiumos/platform/assets.git;a=blob;f=chromeapps/nassh/doc/faq.txt) for more information.
+
+## Advanced usage
+
+### Remote command
+
+To specify a particular command to run on the remote server once the session is established, enter that command into the _Remote command_ field. For example, to resume your `tmux` session automatically each time you connect, you might enter:
+
+    tmux attach-session
+
+If the field is left blank, by default it simply starts your shell.
+
+### Mosh server command
+
+By default, when Mosh for Chrome initially connects to your machine via ssh to setup the mosh session, it runs the `mosh-server` in your `$PATH` and provides some default arguments to it. If you would like to run a different `mosh-server`, or if you would like to start it with different arguments, you may enter that command in the _Mosh server command_ field.
+
+For example, to run a `mosh-server` you built yourself from the upstream sources and installed in `/home/rpwoodbu/bin`, you might enter this into the field:
+
+    /home/rpwoodbu/bin/mosh-server new -s -c 256 -l LANG=en_US.UTF-8
+
+Note that if you do not provide any arguments, the server will be started with none, which may not be the desired configuration. The arguments in the example above are the same as the ones used when the field is blank.
