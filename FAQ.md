@@ -18,7 +18,7 @@ The best way to work around this problem is to use [Mosh](http://mosh.mit.edu) i
 
 ### How can I change the way the terminal looks (font, color, etc.)?
 
-Mosh for Chrome uses the same hterm Javascript terminal emulator as does the famous [Secure Shell](https://chrome.google.com/webstore/detail/secure-shell/pnhechapfaindjhompbnflcldabbghjo) app, and the same tricks work here. Search [their FAQ](https://github.com/libapps/libapps-mirror/blob/master/nassh/doc/faq.txt) for "How do I set terminal preferences". It requires opening the Javascript console. In the example commands, replace `term_` with `mosh_client_.io.terminal_`.
+Mosh for Chrome uses the same hterm Javascript terminal emulator as does the famous [Secure Shell](https://chrome.google.com/webstore/detail/secure-shell/pnhechapfaindjhompbnflcldabbghjo) app, and the same tricks work here. Search [their FAQ](https://chromium.googlesource.com/apps/libapps/+/master/nassh/doc/faq.txt) for "How do I set terminal preferences". It requires opening the Javascript console. In the example commands, replace `term_` with `mosh_client_.io.terminal_`.
 
 Unfortunately, they don't tell you *how* to open the Javascript console. Go to `chrome://extensions` and click `Developer mode`. Then find Mosh on the page, and while Mosh is running and connected, click `mosh_window.html`. That will pop up the developer tools; there click `Console`.
 
