@@ -18,7 +18,7 @@ You can connect to more than one server at a time, or even connect multiple time
 
 ## Copy/Paste
 
-To copy, simply highlight text; it will automatically be placed in your clipboard. To paste, use `Ctrl-Shift-V` (or `Command-V` on the Mac), `Shift-Insert`, or right-click. (NB: Right-clicking is known not to work on Windows.) See the `hterm` [FAQ](http://git.chromium.org/gitweb/?p=chromiumos/platform/assets.git;a=blob;f=chromeapps/nassh/doc/faq.txt) for more information.
+To copy, simply highlight text; it will automatically be placed in your clipboard. To paste, use `Ctrl-Shift-V` (or `Command-V` on the Mac), `Shift-Insert`, or right-click. (NB: Right-clicking is known not to work on Windows.) See the `hterm` [FAQ](https://chromium.googlesource.com/apps/libapps/+/master/nassh/doc/faq.txt) for more information.
 
 ## Advanced usage
 
