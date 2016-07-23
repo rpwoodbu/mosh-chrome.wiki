@@ -10,6 +10,10 @@ You need to have the `mosh-server` installed on the remote machine, which is the
 
 See [[Key-based ssh Authentication]].
 
+### How do I use an SSH agent so I don't have to type in my encrypted private key's password every time?
+
+Unfortunately, Mosh for Chrome does not currently support this. Please see [Issue #78](/rpwoodbu/mosh-chrome/issues/78) for a discussion on this topic. As a workaround, you can use an unencrypted private key, but this obviously has security drawbacks.
+
 ### How do I scroll?
 
 [Mosh](http://mosh.mit.edu) does not support scrolling. This is not a limitation of Mosh for Chrome, but a limitation of [Mosh](http://mosh.mit.edu) itself. It has to do with the fact that [Mosh](http://mosh.mit.edu) may not send intermediate terminal changes to the client, especially over poor connections (that's kinda the point), so the client simply may not have the data for the scrollback buffer.
