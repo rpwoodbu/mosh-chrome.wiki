@@ -13,8 +13,6 @@ You need these to build Mosh for Chrome:
 
 These are seriously the only things required to build Mosh for Chrome. Bazel is the build system used by this project. For more about Bazel, see the section on Bazel on this page.
 
-Ubuntu and Bazel are seriously the only dependencies you must install yourself. 
-
 For interest's sake, here's a partial list of dependencies that Bazel will get for you:
 
   * Mosh
