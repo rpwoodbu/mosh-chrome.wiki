@@ -22,13 +22,11 @@ The best way to work around this problem is to use [Mosh](http://mosh.mit.edu) i
 
 ### How can I change the way the terminal looks (font, color, etc.)?
 
-Mosh for Chrome uses the same hterm Javascript terminal emulator as does the famous [Secure Shell](https://chrome.google.com/webstore/detail/secure-shell/pnhechapfaindjhompbnflcldabbghjo) app, and the same tricks work here. Search [their FAQ](https://chromium.googlesource.com/apps/libapps/+/master/nassh/doc/faq.txt) for "How do I set terminal preferences". It requires opening the Javascript console. In the example commands, replace `term_` with `mosh_client_.io.terminal_`.
+Many options are available under `Preferences`. Mosh for Chrome uses the same hterm Javascript terminal emulator as does the famous [Secure Shell](https://chrome.google.com/webstore/detail/secure-shell/pnhechapfaindjhompbnflcldabbghjo) app. To understand some of the preferences,  search [their FAQ](https://chromium.googlesource.com/apps/libapps/+/master/nassh/doc/faq.txt) for "How do I set terminal preferences". If the preference you want to change isn't in under `Preferences`, you can hack your way into it by opening the Javascript console. There are example commands in the hterm FAQ; replace `term_` with `mosh_client_.io.terminal_`.
 
-Unfortunately, they don't tell you *how* to open the Javascript console. Go to `chrome://extensions` and click `Developer mode`. Then find Mosh on the page, and while Mosh is running and connected, click `mosh_window.html`. That will pop up the developer tools; there click `Console`.
+(If you need to open the Javascript console: Go to `chrome://extensions` and click `Developer mode`. Then find Mosh on the page, and while Mosh is running and connected, click `mosh_window.html`. That will pop up the developer tools; there click `Console`.)
 
-**Pro tip!** If you want to use your window manager's key bindings (e.g, 'Alt-minus' on Chrome OS to minimize), try this:
-
-    mosh_client_.io.terminal_.prefs_.set('alt-sends-what', 'browser-key');
+**Pro tip!** If you want to use your window manager's key bindings (e.g, 'Alt-minus' on Chrome OS to minimize), set `alt-sends-what` to `browser-key`.
 
 You can also experiment with custom terminal init strings. This one has to be done in the `mosh_client.html` JS console. For instance:
 
