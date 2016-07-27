@@ -6,7 +6,7 @@ Mosh for Chrome depends on the server having `mosh` installed. See http://mosh.m
 
 ## Connecting
 
-Mosh for Chrome, like the upstream `mosh` program, uses `ssh` to setup the connection. Just fill in the fields, and an `ssh` connection will be made to the server. This is to establish trust, start `mosh-server`, and get the encryption key. Key-based auth is available, but a bit complicated to setup; see [[Key-based ssh Authentication]] for instructions.
+Mosh for Chrome, like the upstream `mosh` program, uses `ssh` to setup the connection. Just fill in the fields, and an `ssh` connection will be made to the server. This is to establish trust, start `mosh-server`, and get the encryption key. Key-based auth is available; see [[Key-based ssh Authentication]] for instructions.
 
 ## Connecting manually
 
