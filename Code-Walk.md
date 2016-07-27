@@ -39,7 +39,7 @@ Here are some highlights in the directory tree:
  * `external_builds/` - Bazel BUILD files for non-Bazelized external dependencies (which is almost all of them).
  * `mosh_app/` - The Javascript and HTML source for the Chrome App, plus other goo that makes up a Chrome App package. This provides the UI and invokes the NaCl binary from `mosh_nacl/`.
  * `mosh_nacl/` - The source to the NaCl binary which provides Mosh and the SSH-based connection initiation.
- * `mosh_nacl/mosh_nacl.{cc.h}` - This is the main entry point to Mosh for Chrome. It includes all the logic which really makes the app, especially the communication between Mosh and hterm.
+ * `mosh_nacl/mosh_nacl.{cc,h}` - This is the main entry point to Mosh for Chrome. It includes all the logic which really makes the app, especially the communication between Mosh and hterm.
  * `mosh_nacl/pepper_wrapper.{cc,h}` - This contains a bunch of stub functions for making POSIX I/O direct into our POSIX emulation code.
  * `mosh_nacl/pepper_posix*` - All these files implement the POSIX I/O emulation at a high level. They are the "impedance matching" between the POSIX blocking calls (including `select()`) and the Javascript-style asynchronous callback style that the Pepper API uses. These files really stand on their own, and may be broken out into a separate project at some point.
  * `mosh_nacl/ssh.{cc,h}` - This is a C++ API to libssh. The one libssh comes with is weak. It also stands on its own and could be separated.
