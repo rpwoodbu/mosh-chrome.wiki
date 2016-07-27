@@ -47,7 +47,7 @@ Here are some highlights in the directory tree:
 
 ## Bazel
 
-Mosh for Chrome is built using [Bazel](http://www.bazel.io/). Bazel, pronounced "BAY-zel" (like the herb in US English), is Google's own build tool which was recently open sourced. The build "system" that Mosh for Chrome used in the past -- a messy build script and a messier Makefile -- needed to be replaced. It was fragile and hard to maintain, and was not capable of doing incremental builds (at least not reliably). This made the development cycle painful.
+Mosh for Chrome is built using [Bazel](http://www.bazel.io/). Bazel, pronounced "BAY-zel" (like the herb in US English), is Google's own build tool which was recently open sourced. The build "system" that Mosh for Chrome used in the past &mdash; a messy build script and a messier Makefile &mdash; needed to be replaced. It was fragile and hard to maintain, and was not capable of doing incremental builds (at least not reliably). This made the development cycle painful.
 
 Bazel has desirable properties for this project:
 
