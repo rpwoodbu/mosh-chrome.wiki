@@ -11,6 +11,7 @@
 ### Topics
 
  * [[Documentation]]
+ * [[DNS Settings]]
  * [[FAQ]]
  * [[Key-based ssh Authentication]]
  * [[Code Walk]]
