@@ -1,5 +1,3 @@
-# DNS Settings
-
 Mosh for Chrome supports the use of [Google Public DNS-over-HTTPS](https://dns.google.com/) to resolve hostnames to IP addresses. Checking this box circumvents the system resolver (and thus the resolver specified by your local network) in favor of this secure method of looking up domain names in the DNS. This also permits SSHFP records to be looked up and validated with DNSSEC, which is something not available through the resolver API for Chrome apps.
 
 ## Why would I want to use Google Public DNS-over-HTTPS?
