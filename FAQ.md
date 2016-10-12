@@ -14,6 +14,12 @@ See [[Key-based ssh Authentication]].
 
 Unfortunately, Mosh for Chrome does not currently support this. Please see [Issue #78](/rpwoodbu/mosh-chrome/issues/78) for a discussion on this topic. As a workaround, you can use an unencrypted private key, but this obviously has security drawbacks.
 
+### Why doesn't Unicode / wide-character input work?
+
+If you type or paste in something like 日本語, and it comes back as a bunch of � (or just blank), then you need to go into "Preferences" and set `send-encoding` to `utf-8` (found under the heading "Encoding").
+
+Before v0.4.4, Mosh for Chrome forced `send-encoding` to `raw`, which was necessary at the time to make Unicode input work (possibly to work around a terminal emulator bug). In the interim, the behavior of the third-party terminal emulator has changed, making `raw` no longer solve this problem. The default value of `utf-8` now works fine, so as of v0.4.4, Mosh for Chrome simply leaves this setting alone. This means that new Mosh for Chrome users will get `utf-8`, but existing ones will still be set to `raw` as this setting is persisted by the terminal emulator. For rationale as to why this isn't automatically fixed for existing users, see [Issue #135](https://github.com/rpwoodbu/mosh-chrome/issues/135).
+
 ### How do I scroll?
 
 [Mosh](http://mosh.mit.edu) does not support scrolling. This is not a limitation of Mosh for Chrome, but a limitation of [Mosh](http://mosh.mit.edu) itself. It has to do with the fact that [Mosh](http://mosh.mit.edu) may not send intermediate terminal changes to the client, especially over poor connections (that's kinda the point), so the client simply may not have the data for the scrollback buffer.
