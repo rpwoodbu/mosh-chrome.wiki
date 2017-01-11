@@ -22,6 +22,12 @@ To copy, simply highlight text; it will automatically be placed in your clipboar
 
 ## Advanced usage
 
+### Tweaking terminal preferences
+
+There is a preferences editor that allows you to tweak a large number of terminal preferences. Access this by clicking on the `Preferences` link on the window you use to start a new session.
+
+Note that preference changes take effect immediately on all running sessions, and sync with all your browsers if they're logged in and Chrome Sync is enabled.
+
 ### Remote command
 
 To specify a particular command to run on the remote server once the session is established, enter that command into the _Remote command_ field. For example, to resume your `tmux` session automatically each time you connect, you might enter:
