@@ -32,7 +32,7 @@ If you prefer a belt-and-suspenders approach, you can leave this checkbox unchec
 
 ## How do I get in on this whole DNSSEC and SSHFP thing?
 
-Getting your domain setup with DNSSEC is getting easier by the day. CloudFlare [recently made DNSSEC generally available](https://www.cloudflare.com/dns/dnssec/universal-dnssec/) as part of their DNS hosting. Google Cloud DNS is [currently offering it](https://groups.google.com/d/msg/cloud-dns-announce/c7MD0CslHaM/5xf6RXLdCQAJ) in an open Alpha. [Google Domains](https://domains.google/) users stay tuned!
+Getting your domain setup with DNSSEC is getting easier by the day. [Google Domains](https://support.google.com/domains/answer/6387342?hl=en), [Google Cloud DNS](https://cloud.google.com/dns/dnssec), and [CloudFlare](https://www.cloudflare.com/dns/dnssec/universal-dnssec/) all offer fully-managed DNSSEC at no additional cost, and all support the SSHFP record type.
 
 If you run BIND, DigitalOcean has a [decent article](https://www.digitalocean.com/community/tutorials/how-to-setup-dnssec-on-an-authoritative-bind-dns-server--2) on how to get it going, and you can easily "salt to taste" for most Linux setups whether or not you use DigitalOcean. However, a word of caution: Running DNSSEC on your own requires care and feeding, lest your zone commit "DNSSEC Suicide" due to signatures expiring before being regenerated. Unless you are prepared to manage that risk (think monitoring, automation, playbooks, etc.), it is recommended to use one of the aforementioned DNS hosting providers that support DNSSEC.
 
