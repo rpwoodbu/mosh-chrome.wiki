@@ -50,4 +50,4 @@ That said, there are plenty of actors that can ruin your day with bogus certific
 
 ## Disclosure
 
-In the interests of full disclosure, I ([@rpwoodbu](https://github.com/rpwoodbu)) am a member of the Google DNS team, which includes Google Public DNS and Google Cloud DNS.
+In the interests of full disclosure, I ([@rpwoodbu](https://github.com/rpwoodbu)) was a member of the Google DNS team, which includes Google Public DNS and Google Cloud DNS.
