@@ -6,12 +6,7 @@ The code is fairly self-documenting. Use this wiki page to get your bearings, th
 
 ## Dependencies
 
-You need these to build Mosh for Chrome:
-
-  * [Ubuntu](http://www.ubuntu.com/) 14.04.4 LTS "Trusty" (may work on another Ubuntu version; not tested)
-  * [Bazel](http://www.bazel.io/)
-
-These are seriously the only things required to build Mosh for Chrome. Bazel is the build system used by this project. For more about Bazel, see the section on Bazel on this page.
+Almost all the dependencies will be downloaded for you, including Bazel, the build system. (There may be a few common dependencies you need, but most systems will have them.)
 
 For interest's sake, here's a partial list of dependencies that Bazel will get for you:
 
@@ -54,6 +49,6 @@ Bazel has desirable properties for this project:
   * **First-class ability to download and build dependencies.** Mosh for Chrome is essentially being cross-compiled, making the local system's libraries useless. Lots of dependencies need to be gotten. The old `build.sh` did that, somewhat poorly: If you updated a downloaded dependency, you'd better scrap the whole `build/` directory and start over. Bazel doesn't have this problem, because...
   * **Efficient and provably correct incremental builds.** Bazel builds in "sandboxes" which prevent undeclared dependencies from being accessible from code being built. This ensures that Bazel has a reliable dependency graph. Bazel also looks not at timestamps but at the content of build outputs to determine if targets need to be rebuilt. This means that you might, e.g., change the name of a local variable, and Bazel will build that one target, then realize the optimized binary output didn't change, and not bother to build anything else, declaring the build to be up-to-date already.
 
-Bazel has many other desirable properties, but these were the areas most in need of improvement. The only downside to Bazel is that it requires Java (sorry).
+Bazel has many other desirable properties, but these were the areas most in need of improvement.
 
 In order to insulate contributors from having to learn a new build system, there is a `build.sh` script. But unlike the old one, it does no real "work"; it just composes the Bazel command to run to produce the app.
